@@ -29,6 +29,10 @@ AI 不能联网？去 [t.marsren.ai](https://t.marsren.ai) 下载课程全文 PD
 
 配套《落地练习册》（六张可打印的 A4 工作表）：[workbook/](workbook/) 或 [t.marsren.ai](https://t.marsren.ai)。
 
+## 研究库：没上台的另一大半
+
+这门课背后的研究比课程本身大得多，正在分批开源到 [research/](research/)：思想家与理论谱系（thinkers）、**反方与边界**（counterpoints——这套课哪里可能不对）、信息源雷达（radar）已上线；案例库与框架对比整理中。[research/INDEX.md](research/INDEX.md) 是给 AI 检索用的一行一条索引——落地参谋提示词 v2 会先了解你的处境，再来这里按需取材。
+
 ## 关于
 
 - 作者：任鑫（Mars）——连续创业者（今夜酒店特价 / Get AI 助理，京东到家早期团队），AI 投资人，播客与公众号「AI 炼金术」主理人。
